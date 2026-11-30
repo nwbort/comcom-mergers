@@ -152307,7 +152307,26 @@
           "title": "Submissions on Statement of Preliminary Issues",
           "summary": null,
           "status": null,
-          "documents": []
+          "documents": [
+            {
+              "File.ID": 31038,
+              "File.Title": "Anonymous A – Submission on Statement of Preliminary Issues – 26 November 2026",
+              "File.Name": "Anonymous-A-Submission-on-Statement-of-Preliminary-Issues-26-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Anonymous-A-Submission-on-Statement-of-Preliminary-Issues-26-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "429 KB",
+              "File.PublishDate": "30 Nov 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 0
+            }
+          ]
         },
         {
           "date": "2026-11-25",
@@ -152398,7 +152417,26 @@
           "title": "Submissions on Statement of Preliminary Issues",
           "summary": null,
           "status": null,
-          "documents": []
+          "documents": [
+            {
+              "File.ID": 31038,
+              "File.Title": "Anonymous A – Submission on Statement of Preliminary Issues – 26 November 2026",
+              "File.Name": "Anonymous-A-Submission-on-Statement-of-Preliminary-Issues-26-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Anonymous-A-Submission-on-Statement-of-Preliminary-Issues-26-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "429 KB",
+              "File.PublishDate": "30 Nov 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 0
+            }
+          ]
         },
         {
           "date": "2026-11-25",
@@ -153288,11 +153326,37 @@
       },
       "updates": [
         {
-          "date": "2026-11-27",
-          "title": "Decision due",
+          "date": "2027-01-27",
+          "title": "Decision due (timeframe extended to consider remedy proposal)",
           "summary": null,
           "status": null,
           "documents": []
+        },
+        {
+          "date": "2026-11-27",
+          "title": "Decision due (extension to 27 January 2027)",
+          "summary": null,
+          "status": "Completed",
+          "documents": [
+            {
+              "File.ID": 31035,
+              "File.Title": "Zoetis Neogen – Remedy offer summary – 27 November 2026",
+              "File.Name": "Zoetis-Neogen-Remedy-offer-summary-27-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Zoetis-Neogen-Remedy-offer-summary-27-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "59 KB",
+              "File.PublishDate": "27 Nov 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 475,
+              "SelectedSubContentType.Name": "Other",
+              "Sort": 0
+            }
+          ]
         },
         {
           "date": "2026-11-20",
@@ -153553,11 +153617,37 @@
       },
       "updates": [
         {
-          "date": "2026-11-27",
-          "title": "Decision due",
+          "date": "2027-01-27",
+          "title": "Decision due (timeframe extended to consider remedy proposal)",
           "summary": null,
           "status": null,
           "documents": []
+        },
+        {
+          "date": "2026-11-27",
+          "title": "Decision due (extension to 27 January 2027)",
+          "summary": null,
+          "status": "Completed",
+          "documents": [
+            {
+              "File.ID": 31035,
+              "File.Title": "Zoetis Neogen – Remedy offer summary – 27 November 2026",
+              "File.Name": "Zoetis-Neogen-Remedy-offer-summary-27-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Zoetis-Neogen-Remedy-offer-summary-27-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "59 KB",
+              "File.PublishDate": "27 Nov 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 475,
+              "SelectedSubContentType.Name": "Other",
+              "Sort": 0
+            }
+          ]
         },
         {
           "date": "2026-11-20",
