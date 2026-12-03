@@ -5349,36 +5349,9 @@
     "date": "17 March 1992",
     "link": "https://www.comcom.govt.nz/case-register/case-register-entries/the-christchurch-press-company-ltd-independent-newspapers-ltd/",
     "details": {
-      "description": "Shares 100%",
-      "case_details": {
-        "parties": "The Christchurch Press Company Ltd (Independent Newspapers Ltd); Christchurch Midweek Mail Ltd",
-        "category": "Merger application",
-        "sub-category": "Clearance",
-        "act/section/part": "Commerce Act 1986 s 66",
-        "industry": "Information media",
-        "status": "Closed",
-        "outcome": "Merger cleared",
-        "case_number": "",
-        "date_opened": "03 March 1992",
-        "date_closed": "17 March 1992",
-        "contact_person": ""
-      },
-      "updates": [
-        {
-          "date": "1992-03-17",
-          "title": "Date closed",
-          "summary": "",
-          "status": "Open",
-          "documents": []
-        },
-        {
-          "date": "1992-03-03",
-          "title": "Date opened",
-          "summary": "",
-          "status": "Open",
-          "documents": []
-        }
-      ]
+      "description": "",
+      "case_details": {},
+      "updates": []
     }
   },
   {
@@ -150697,6 +150670,60 @@
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
               "Sort": 10
+            },
+            {
+              "File.ID": 31049,
+              "File.Title": "AgriHealth – Submission on Statement of Preliminary Issues – 18 November 2026",
+              "File.Name": "AgriHealth-Submission-on-Statement-of-Preliminary-Issues-18-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/AgriHealth-Submission-on-Statement-of-Preliminary-Issues-18-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "206 KB",
+              "File.PublishDate": "03 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 0
+            },
+            {
+              "File.ID": 31050,
+              "File.Title": "Anonymous C  – Submission on Statement of Preliminary Issues – 3 November 2026",
+              "File.Name": "Anonymous-C-Submission-on-Statement-of-Preliminary-Issues-3-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Anonymous-C-Submission-on-Statement-of-Preliminary-Issues-3-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "125 KB",
+              "File.PublishDate": "03 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 0
+            },
+            {
+              "File.ID": 31051,
+              "File.Title": "Paradise Vets – Submission on Statement of Preliminary Issues – 11 November 2026",
+              "File.Name": "Paradise-Vets-Submission-on-Statement-of-Preliminary-Issues-11-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Paradise-Vets-Submission-on-Statement-of-Preliminary-Issues-11-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "231 KB",
+              "File.PublishDate": "03 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 0
             }
           ]
         },
@@ -150969,6 +150996,60 @@
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
               "Sort": 10
+            },
+            {
+              "File.ID": 31049,
+              "File.Title": "AgriHealth – Submission on Statement of Preliminary Issues – 18 November 2026",
+              "File.Name": "AgriHealth-Submission-on-Statement-of-Preliminary-Issues-18-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/AgriHealth-Submission-on-Statement-of-Preliminary-Issues-18-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "206 KB",
+              "File.PublishDate": "03 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 0
+            },
+            {
+              "File.ID": 31050,
+              "File.Title": "Anonymous C  – Submission on Statement of Preliminary Issues – 3 November 2026",
+              "File.Name": "Anonymous-C-Submission-on-Statement-of-Preliminary-Issues-3-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Anonymous-C-Submission-on-Statement-of-Preliminary-Issues-3-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "125 KB",
+              "File.PublishDate": "03 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 0
+            },
+            {
+              "File.ID": 31051,
+              "File.Title": "Paradise Vets – Submission on Statement of Preliminary Issues – 11 November 2026",
+              "File.Name": "Paradise-Vets-Submission-on-Statement-of-Preliminary-Issues-11-November-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Paradise-Vets-Submission-on-Statement-of-Preliminary-Issues-11-November-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "231 KB",
+              "File.PublishDate": "03 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 0
             }
           ]
         },
