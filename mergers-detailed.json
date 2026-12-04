@@ -5349,9 +5349,36 @@
     "date": "17 March 1992",
     "link": "https://www.comcom.govt.nz/case-register/case-register-entries/the-christchurch-press-company-ltd-independent-newspapers-ltd/",
     "details": {
-      "description": "",
-      "case_details": {},
-      "updates": []
+      "description": "Shares 100%",
+      "case_details": {
+        "parties": "The Christchurch Press Company Ltd (Independent Newspapers Ltd); Christchurch Midweek Mail Ltd",
+        "category": "Merger application",
+        "sub-category": "Clearance",
+        "act/section/part": "Commerce Act 1986 s 66",
+        "industry": "Information media",
+        "status": "Closed",
+        "outcome": "Merger cleared",
+        "case_number": "",
+        "date_opened": "03 March 1992",
+        "date_closed": "17 March 1992",
+        "contact_person": ""
+      },
+      "updates": [
+        {
+          "date": "1992-03-17",
+          "title": "Date closed",
+          "summary": "",
+          "status": "Open",
+          "documents": []
+        },
+        {
+          "date": "1992-03-03",
+          "title": "Date opened",
+          "summary": "",
+          "status": "Open",
+          "documents": []
+        }
+      ]
     }
   },
   {
