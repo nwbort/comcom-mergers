@@ -150506,8 +150506,15 @@
       },
       "updates": [
         {
-          "date": "2026-12-16",
+          "date": "2027-02-12",
           "title": "Decision due",
+          "summary": null,
+          "status": null,
+          "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Decision due (extension to 12 February 2027)",
           "summary": null,
           "status": null,
           "documents": []
@@ -150832,8 +150839,15 @@
       },
       "updates": [
         {
-          "date": "2026-12-16",
+          "date": "2027-02-12",
           "title": "Decision due",
+          "summary": null,
+          "status": null,
+          "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "title": "Decision due (extension to 12 February 2027)",
           "summary": null,
           "status": null,
           "documents": []
@@ -152432,7 +152446,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 1
             },
             {
               "File.ID": 31148,
@@ -152450,7 +152464,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 3
             },
             {
               "File.ID": 31149,
@@ -152468,7 +152482,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 4
             },
             {
               "File.ID": 31150,
@@ -152486,7 +152500,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 5
             },
             {
               "File.ID": 31151,
@@ -152504,7 +152518,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 6
             },
             {
               "File.ID": 31145,
@@ -152522,7 +152536,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 7
             },
             {
               "File.ID": 31146,
@@ -152540,7 +152554,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 9
             },
             {
               "File.ID": 31147,
@@ -152558,7 +152572,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 10
             },
             {
               "File.ID": 31152,
@@ -152576,7 +152590,43 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 11
+            },
+            {
+              "File.ID": 31156,
+              "File.Title": "Anonymous B (A Policy Holder) Submission – Submission on Partners Life Fidelity Life Statement of Preliminary Issues – 7 December 2026",
+              "File.Name": "Anonymous-B-A-Policy-Holder-Submission-Submission-on-Partners-Life-Fidelity-Life-Statement-of-Preliminary-Issues-7-December-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Anonymous-B-A-Policy-Holder-Submission-Submission-on-Partners-Life-Fidelity-Life-Statement-of-Preliminary-Issues-7-December-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "135 KB",
+              "File.PublishDate": "14 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 2
+            },
+            {
+              "File.ID": 31157,
+              "File.Title": "Anonymous H – Submission on Partners Life Fidelity Life Statement of Preliminary Issues – 9 December 2026",
+              "File.Name": "Anonymous-H-Submission-on-Partners-Life-Fidelity-Life-Statement-of-Preliminary-Issues-9-December-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Anonymous-H-Submission-on-Partners-Life-Fidelity-Life-Statement-of-Preliminary-Issues-9-December-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "532 KB",
+              "File.PublishDate": "14 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 8
             }
           ]
         },
@@ -152686,7 +152736,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 1
             },
             {
               "File.ID": 31148,
@@ -152704,7 +152754,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 3
             },
             {
               "File.ID": 31149,
@@ -152722,7 +152772,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 4
             },
             {
               "File.ID": 31150,
@@ -152740,7 +152790,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 5
             },
             {
               "File.ID": 31151,
@@ -152758,7 +152808,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 6
             },
             {
               "File.ID": 31145,
@@ -152776,7 +152826,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 7
             },
             {
               "File.ID": 31146,
@@ -152794,7 +152844,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 9
             },
             {
               "File.ID": 31147,
@@ -152812,7 +152862,7 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 10
             },
             {
               "File.ID": 31152,
@@ -152830,7 +152880,43 @@
               "SelectedContentType.Name": "Merger documents",
               "SelectedSubContentType.ID": 471,
               "SelectedSubContentType.Name": "Submission",
-              "Sort": 0
+              "Sort": 11
+            },
+            {
+              "File.ID": 31156,
+              "File.Title": "Anonymous B (A Policy Holder) Submission – Submission on Partners Life Fidelity Life Statement of Preliminary Issues – 7 December 2026",
+              "File.Name": "Anonymous-B-A-Policy-Holder-Submission-Submission-on-Partners-Life-Fidelity-Life-Statement-of-Preliminary-Issues-7-December-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Anonymous-B-A-Policy-Holder-Submission-Submission-on-Partners-Life-Fidelity-Life-Statement-of-Preliminary-Issues-7-December-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "135 KB",
+              "File.PublishDate": "14 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 2
+            },
+            {
+              "File.ID": 31157,
+              "File.Title": "Anonymous H – Submission on Partners Life Fidelity Life Statement of Preliminary Issues – 9 December 2026",
+              "File.Name": "Anonymous-H-Submission-on-Partners-Life-Fidelity-Life-Statement-of-Preliminary-Issues-9-December-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Anonymous-H-Submission-on-Partners-Life-Fidelity-Life-Statement-of-Preliminary-Issues-9-December-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "532 KB",
+              "File.PublishDate": "14 Dec 2026",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 468,
+              "SelectedContentType.Name": "Merger documents",
+              "SelectedSubContentType.ID": 471,
+              "SelectedSubContentType.Name": "Submission",
+              "Sort": 8
             }
           ]
         },
