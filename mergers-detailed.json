@@ -21026,9 +21026,62 @@
     "date": "3 December 1997",
     "link": "https://www.comcom.govt.nz/case-register/case-register-entries/pri-flight-catering-ltdpacific-rim-investments-ltd/",
     "details": {
-      "description": "",
-      "case_details": {},
-      "updates": []
+      "description": "Assets 100%",
+      "case_details": {
+        "parties": "PRI Flight Catering Limited(Pacific Rim Investments Limited); Air New Zealand Limited(Flight Catering Business)",
+        "category": "Merger application",
+        "sub-category": "Clearance",
+        "act/section/part": "Commerce Act 1986 s 66",
+        "industry": "Transport, postal, and warehousing",
+        "status": "Closed",
+        "outcome": "Merger declined",
+        "case_number": "Declined: 03/12/1997 Decision No: 284",
+        "date_opened": "26 February 1997",
+        "date_closed": "03 December 1997",
+        "contact_person": ""
+      },
+      "updates": [
+        {
+          "date": "1997-12-03",
+          "title": "Date closed",
+          "summary": null,
+          "status": "Completed",
+          "documents": []
+        },
+        {
+          "date": "1997-03-12",
+          "title": "Decision 284 - Application for Acquisition Clearance - Pri Flight Catering and Air NZ - 12 March 1997",
+          "summary": null,
+          "status": "Completed",
+          "documents": [
+            {
+              "File.ID": 22867,
+              "File.Title": "284.pdf",
+              "File.Name": "284.pdf",
+              "File.URL": "/assets/pdf_file/0016/70108/284.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "203 KB",
+              "File.PublishDate": "26 Jul 2013",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 459,
+              "SelectedContentType.Name": "Commission determination",
+              "SelectedSubContentType.ID": 470,
+              "SelectedSubContentType.Name": "Determination",
+              "Sort": 0
+            }
+          ]
+        },
+        {
+          "date": "1997-02-26",
+          "title": "Date opened",
+          "summary": null,
+          "status": "Completed",
+          "documents": []
+        }
+      ]
     }
   },
   {
@@ -21038,9 +21091,62 @@
     "date": "3 December 1997",
     "link": "https://www.comcom.govt.nz/case-register/case-register-entries/pri-flight-catering-ltdpacific-rim-investments-ltd/",
     "details": {
-      "description": "",
-      "case_details": {},
-      "updates": []
+      "description": "Assets 100%",
+      "case_details": {
+        "parties": "PRI Flight Catering Limited(Pacific Rim Investments Limited); Air New Zealand Limited(Flight Catering Business)",
+        "category": "Merger application",
+        "sub-category": "Clearance",
+        "act/section/part": "Commerce Act 1986 s 66",
+        "industry": "Transport, postal, and warehousing",
+        "status": "Closed",
+        "outcome": "Merger declined",
+        "case_number": "Declined: 03/12/1997 Decision No: 284",
+        "date_opened": "26 February 1997",
+        "date_closed": "03 December 1997",
+        "contact_person": ""
+      },
+      "updates": [
+        {
+          "date": "1997-12-03",
+          "title": "Date closed",
+          "summary": null,
+          "status": "Completed",
+          "documents": []
+        },
+        {
+          "date": "1997-03-12",
+          "title": "Decision 284 - Application for Acquisition Clearance - Pri Flight Catering and Air NZ - 12 March 1997",
+          "summary": null,
+          "status": "Completed",
+          "documents": [
+            {
+              "File.ID": 22867,
+              "File.Title": "284.pdf",
+              "File.Name": "284.pdf",
+              "File.URL": "/assets/pdf_file/0016/70108/284.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "203 KB",
+              "File.PublishDate": "26 Jul 2013",
+              "SelectedCategory.ID": 493,
+              "SelectedCategory.Name": "Mergers and acquisitions",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 459,
+              "SelectedContentType.Name": "Commission determination",
+              "SelectedSubContentType.ID": 470,
+              "SelectedSubContentType.Name": "Determination",
+              "Sort": 0
+            }
+          ]
+        },
+        {
+          "date": "1997-02-26",
+          "title": "Date opened",
+          "summary": null,
+          "status": "Completed",
+          "documents": []
+        }
+      ]
     }
   },
   {
