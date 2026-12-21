@@ -138098,6 +138098,39 @@
       },
       "updates": [
         {
+          "date": "2026-12-15",
+          "title": "High Court judgment",
+          "summary": null,
+          "status": "Completed",
+          "documents": [
+            {
+              "File.ID": 31194,
+              "File.Title": "Commerce Commission v Foodstuffs North Island Ltd – Judgment – 15 December 2026",
+              "File.Name": "Commerce-Commission-v-Foodstuffs-North-Island-Ltd-Judgment-15-December-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Commerce-Commission-v-Foodstuffs-North-Island-Ltd-Judgment-15-December-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "785 KB",
+              "File.PublishDate": "18 Dec 2026",
+              "SelectedCategory.ID": 492,
+              "SelectedCategory.Name": "Consumer credit",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 476,
+              "SelectedContentType.Name": "Enforcement documents",
+              "SelectedSubContentType.ID": 477,
+              "SelectedSubContentType.Name": "Judgment",
+              "Sort": 0
+            }
+          ]
+        },
+        {
+          "date": "2026-03-06",
+          "title": "High Court hearing",
+          "summary": null,
+          "status": "Completed",
+          "documents": []
+        },
+        {
           "date": "2024-10-01",
           "title": "Decision date",
           "summary": null,
@@ -139277,6 +139310,39 @@
         "contact_person": ""
       },
       "updates": [
+        {
+          "date": "2026-12-15",
+          "title": "High Court judgment",
+          "summary": null,
+          "status": "Completed",
+          "documents": [
+            {
+              "File.ID": 31194,
+              "File.Title": "Commerce Commission v Foodstuffs North Island Ltd – Judgment – 15 December 2026",
+              "File.Name": "Commerce-Commission-v-Foodstuffs-North-Island-Ltd-Judgment-15-December-2026.pdf",
+              "File.URL": "/assets/Documents/timeline/Commerce-Commission-v-Foodstuffs-North-Island-Ltd-Judgment-15-December-2026.pdf",
+              "File.FileType": "PDF",
+              "File.FileSize": "785 KB",
+              "File.PublishDate": "18 Dec 2026",
+              "SelectedCategory.ID": 492,
+              "SelectedCategory.Name": "Consumer credit",
+              "SelectedSubCategory.ID": 0,
+              "SelectedSubCategory.Name": null,
+              "SelectedContentType.ID": 476,
+              "SelectedContentType.Name": "Enforcement documents",
+              "SelectedSubContentType.ID": 477,
+              "SelectedSubContentType.Name": "Judgment",
+              "Sort": 0
+            }
+          ]
+        },
+        {
+          "date": "2026-03-06",
+          "title": "High Court hearing",
+          "summary": null,
+          "status": "Completed",
+          "documents": []
+        },
         {
           "date": "2024-10-01",
           "title": "Decision date",
