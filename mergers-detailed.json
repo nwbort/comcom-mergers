@@ -153172,10 +153172,17 @@
       },
       "updates": [
         {
-          "date": "2026-12-21",
+          "date": "2027-04-09",
           "title": "Decision date",
           "summary": null,
           "status": null,
+          "documents": []
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Decision date (extension to 9 April 2027)",
+          "summary": null,
+          "status": "Completed",
           "documents": []
         },
         {
@@ -153577,10 +153584,17 @@
       },
       "updates": [
         {
-          "date": "2026-12-21",
+          "date": "2027-04-09",
           "title": "Decision date",
           "summary": null,
           "status": null,
+          "documents": []
+        },
+        {
+          "date": "2026-12-21",
+          "title": "Decision date (extension to 9 April 2027)",
+          "summary": null,
+          "status": "Completed",
           "documents": []
         },
         {
